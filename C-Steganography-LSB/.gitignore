@@ -1,0 +1,4 @@
+*.o
+/steganography
+/stego.bmp
+/decoded.txt
